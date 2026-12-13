@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.SmartMediaCompressor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#5146E5</item>
+        <item name="colorPrimaryVariant">#3429B8</item>
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="android:statusBarColor">#24213A</item>
+        <item name="android:navigationBarColor">#171625</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
